@@ -1,0 +1,10 @@
+# Tested with Python 3.13 on CPU (tensorflow-cpu 2.22). On Kaggle/GPU use `tensorflow` instead.
+tensorflow>=2.16
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+scikit-learn==1.10.0
+pandas==3.1.2
+matplotlib==3.11.2
+pillow==13.0.0
+huggingface_hub==2.8.0
